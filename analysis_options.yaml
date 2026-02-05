@@ -1,0 +1,7 @@
+include: package:flutter_lints/flutter.yaml
+analyzer:
+  errors:
+    depend_on_referenced_packages: ignore
+    non_constant_identifier_names: ignore
+    unnecessary_cast: ignore
+    unused_import: ignore
